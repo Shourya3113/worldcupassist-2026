@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CopaAssist 2026: World Cup Logistics Portal</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+    <!-- Background Blur Effect -->
+    <div class="glow-bg"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="brand">
+                <i class="fa-solid fa-trophy brand-logo"></i>
+                <h1>COPA<span>ASSIST 2026</span></h1>
+            </a>
+            
+            <div class="search-bar-container">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="search-input" placeholder="Search matches, venues, or transit hubs...">
+            </div>
+
+            <div class="nav-actions">
+                <div class="config-badge" id="config-status">
+                    <span class="status-dot"></span>
+                    <span id="config-status-text">Checking API Connection...</span>
+                </div>
+                <button class="cart-btn"><i class="fa-solid fa-map-location-dot"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-container">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <span class="hero-tag">FIFA World Cup 2026</span>
+                <h2>Smart Fan Logistics & Surge Navigation</h2>
+                <p>Navigate the beautiful game without the crowd congestion. Look up matches, find local restaurants, check transit delay alerts, and chat with our AI Co-Pilot for real-time recommendations.</p>
+            </div>
+        </section>
+
+        <!-- Directory Filter Bar -->
+        <section class="filter-bar">
+            <h3>Event Directory</h3>
+            <div class="category-filters" id="category-filters-container">
+                <button class="filter-btn active" data-category="all">All Info</button>
+                <button class="filter-btn" data-category="match">Matches</button>
+                <button class="filter-btn" data-category="restaurant">Dining & Pubs</button>
+                <button class="filter-btn" data-category="transit">Transit Hubs</button>
+                <button class="filter-btn" data-category="fan_zone">Fan Zones</button>
+            </div>
+        </section>
+
+        <!-- Directory Grid -->
+        <section class="product-grid" id="product-grid-container">
+            <!-- Filled dynamically by app.js -->
+            <div class="loading-state">
+                <i class="fa-solid fa-spinner fa-spin loading-icon"></i>
+                <p>Loading World Cup directory from Elasticsearch...</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Chat Trigger Bubble -->
+    <div class="chat-bubble" id="chat-trigger">
+        <i class="fa-solid fa-robot chat-bubble-icon"></i>
+        <span class="chat-tooltip">Ask CopaAssist</span>
+    </div>
+
+    <!-- Slide-Out Chat Drawer -->
+    <aside class="chat-drawer" id="chat-drawer">
+        <div class="drawer-header">
+            <div class="agent-profile">
+                <div class="agent-avatar"><i class="fa-solid fa-shield-halved"></i></div>
+                <div class="agent-info">
+                    <h4>CopaAssist Co-Pilot</h4>
+                    <span class="agent-status" id="agent-status-label">Online</span>
+                </div>
+            </div>
+            <button class="close-drawer-btn" id="chat-close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="drawer-messages" id="chat-messages">
+            <div class="message system-msg">
+                <p>Hi! I'm CopaAssist, your World Cup 2026 Logistics Coordinator. I can search matches, find local pubs near stadiums, check transit bottlenecks, and help you avoid tourist surges. What stadium are you heading to?</p>
+            </div>
+        </div>
+
+        <div class="drawer-input-area">
+            <input type="text" id="chat-input" placeholder="Ask about transit, venues, or matches...">
+            <button id="chat-send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+    </aside>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+elasticsearch>=8.0.0
+fastapi
+uvicorn
+google-cloud-discoveryengine
+pydantic
+python-multipart

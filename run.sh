@@ -3,7 +3,7 @@
 # Exit immediately if a command exits with a non-zero status
 set -e
 
-echo "=== Aura Retail Storefront Startup Script ==="
+echo "=== WorldCupAssist 2026 Startup Script ==="
 
 # 1. Activate virtual environment
 if [ -d ".venv" ]; then

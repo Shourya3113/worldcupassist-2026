@@ -22,7 +22,7 @@ fi
 # 3. Deploy to Cloud Run
 # This will upload the code, build the container, and deploy it to a public URL.
 echo "Deploying to Google Cloud Run..."
-gcloud run deploy copaassist-2026 \
+gcloud run deploy worldcupassist-2026 \
   --source . \
   --platform managed \
   --allow-unauthenticated \

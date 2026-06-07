@@ -11,7 +11,7 @@ from elasticsearch import Elasticsearch
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-app = FastAPI(title="CopaAssist 2026: World Cup Logistics Portal")
+app = FastAPI(title="WorldCupAssist 2026: World Cup Logistics Portal")
 
 # State & Configuration
 ELASTIC_URL = os.environ.get("ELASTIC_URL")
@@ -114,9 +114,9 @@ def api_chat(req: ChatRequest):
             logger.error(f"GCP Agent Builder Converse API call failed: {e}. Falling back to simulation.")
             pass
 
-    # Mode 2: Local Simulation Mode (queries Elasticsearch and replies as CopaAssist)
+    # Mode 2: Local Simulation Mode (queries Elasticsearch and replies as WorldCupAssist)
     logger.info("Running chat in local simulation mode...")
-    reply = "Hello! I am CopaAssist, your World Cup 2026 Logistics Coordinator. How can I help you plan your journey today?"
+    reply = "Hello! I am WorldCupAssist, your World Cup 2026 Logistics Coordinator. How can I help you plan your journey today?"
     
     msg = req.message.lower()
     

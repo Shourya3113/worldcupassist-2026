@@ -1,6 +1,6 @@
-# CopaAssist 2026: World Cup Fan & Tourist Surge Planner
+# WorldCupAssist 2026: World Cup Fan & Tourist Surge Planner
 
-**CopaAssist 2026** is a smart, interactive fan portal and logistics co-pilot. Built using **Google Cloud Agent Builder** (Vertex AI Agent Builder) and **Elasticsearch Serverless** via the **Model Context Protocol (MCP)**, it helps fans plan transit, look up match schedules, and discover local spots (like restaurants, pubs, and fan zones) while avoiding crowd surges.
+**WorldCupAssist 2026** is a smart, interactive fan portal and logistics co-pilot. Built using **Google Cloud Agent Builder** (Vertex AI Agent Builder) and **Elasticsearch Serverless** via the **Model Context Protocol (MCP)**, it helps fans plan transit, look up match schedules, and discover local spots (like restaurants, pubs, and fan zones) while avoiding crowd surges.
 
 This project was built for the **Google Cloud Rapid Agent Hackathon (Elastic Track - 2026 World Cup Challenge)**.
 
